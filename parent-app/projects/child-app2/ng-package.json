@@ -1,0 +1,8 @@
+{
+  "$schema": "../../node_modules/ng-packagr/ng-package.schema.json",
+  "dest": "../../dist/child-app2",
+  "lib": {
+    "entryFile": "src/public-api.ts"
+  },
+  "assets": [ { "input": "src/lib", "glob": "styles.css", "output": "." } ]
+}
